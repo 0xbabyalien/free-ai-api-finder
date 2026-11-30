@@ -1,0 +1,31 @@
+{
+  "name": "free-ai-api-finder",
+  "version": "2.0.0",
+  "private": false,
+  "description": "Open-source AI API discovery, pricing intelligence, and health monitoring.",
+  "license": "MIT",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20.11.0"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "crawl": "node scripts/crawl.js",
+    "db:init": "node scripts/init-db.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.7.0",
+    "cheerio": "^1.0.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0",
+    "morgan": "^1.10.0",
+    "node-cron": "^3.0.3",
+    "zod": "^3.24.1"
+  },
+  "allowScripts": {
+    "better-sqlite3@11.10.0": true
+  }
+}
